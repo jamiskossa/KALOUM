@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .delay-100 {
+    animation-delay: 100ms;
+  }
+  .delay-200 {
+    animation-delay: 200ms;
+  }
+}
+
+@layer base {
+  :root {
+    --pharma-green: 74, 222, 128;
+    --pharma-green-dark: 34, 197, 94;
+    --pharma-green-darker: 22, 163, 74;
+    --pharma-green-light: 134, 239, 172;
+    --pharma-green-lighter: 187, 247, 208;
+    --pharma-lime: 132, 204, 22;
+    --pharma-lime-light: 163, 230, 53;
+    --pharma-emerald: 16, 185, 129;
+    --pharma-emerald-dark: 5, 150, 105;
+    --pharma-mint: 110, 231, 183;
+    --pharma-mint-light: 167, 243, 208;
+    --pharma-forest: 20, 83, 45;
+    --pharma-teal: 74, 124, 126;
+    --pharma-light: 240, 253, 244;
+    --pharma-gray: 102, 115, 113;
+    --pharma-dark: 20, 83, 45;
+  }
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 15px rgba(74, 222, 128, 0.4); }
+  100% { box-shadow: 0 0 35px rgba(132, 204, 22, 0.6); }
+}
+
+@keyframes shine {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

@@ -1,0 +1,12 @@
+INSTRUCTIONS POUR AJOUTER LA BANNIÈRE
+======================================
+
+Pour afficher votre bannière officielle sur la page d'accueil :
+
+1. Sauvegardez votre image de bannière (WhatsApp_Image_2026-02-12_at_18.58.56.jpeg)
+2. Renommez-la en : banner.jpg
+3. Placez-la dans ce dossier : public/images/banner.jpg
+
+L'image sera automatiquement affichée sur la page d'accueil.
+
+Si l'image n'est pas trouvée, un placeholder avec le logo sera affiché à la place.
